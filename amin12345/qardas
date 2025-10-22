@@ -1,0 +1,4 @@
+echo ("qardas123">qardas.txt)
+git init
+.gitignore
+git add . 
